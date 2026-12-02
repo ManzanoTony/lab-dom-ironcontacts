@@ -55,6 +55,16 @@ threeContacts.forEach((contact) => {
   `;
 
   tableBody.appendChild(row);
+
+  const deleteButton = row.querySelector(".btn-delete");
+  deleteButton.addEventListener("click", function () {
+    row.remove();
+  });
+
+  const likeButton = row.querySelector(".btn-like");
+  likeButton.addEventListener("click", function () {
+    likeButton.classList.toggle("selected");
+  });
 });
 
 // ITERATION 2 - Delete Buttons
